@@ -21,7 +21,7 @@ Uma extensão simples para salvar notas sobre sites que você visita. Funciona c
 
 4. Selecione a pasta onde está a extensão:
    ```
-   /var/www/html/chrome-notes/
+   /var/www/html/<bookmark-notes>/
    ```
 
 5. O ícone 📝 aparecerá na barra de extensões do Chrome
