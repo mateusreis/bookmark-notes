@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark Notes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><i class="fas fa-bookmark"></i> Bookmark Notes</h1>
+    </header>
+
+    <!-- Current Site Section -->
+    <section class="current-site">
+      <div class="site-info">
+        <h3 id="current-title">Loading...</h3>
+        <p id="current-url" class="url-text"></p>
+      </div>
+
+      <div class="note-input-section">
+        <textarea
+          id="note-input"
+          placeholder="Add a note about this site..."
+          rows="3"
+        ></textarea>
+        <button id="save-btn" class="btn-primary">
+          <i class="fas fa-save"></i> Save Note
+        </button>
+      </div>
+    </section>
+
+    <!-- Saved Sites Section -->
+    <section class="saved-sites">
+      <div class="section-header">
+        <h3><i class="fas fa-list"></i> Saved Sites</h3>
+        <div class="section-actions">
+          <button id="export-btn" class="btn-secondary" title="Export all sites as text file">
+            <i class="fas fa-download"></i> Export
+          </button>
+          <button id="clear-all-btn" class="btn-secondary" title="Clear all saved sites">
+            <i class="fas fa-trash"></i> Clear All
+          </button>
+        </div>
+      </div>
+      
+      <div id="sites-list" class="sites-list">
+        <p class="empty-message">No saved sites yet</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
